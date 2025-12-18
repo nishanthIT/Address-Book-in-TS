@@ -1,0 +1,28 @@
+{
+  "name": "address-book-in-ts",
+  "version": "1.0.0",
+  "description": "A TypeScript implementation of an Address Book System",
+  "main": "dist/AddressBookMain.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/AddressBookMain.js",
+    "dev": "ts-node src/AddressBookMain.ts",
+    "watch": "tsc -w"
+  },
+  "keywords": [
+    "typescript",
+    "address-book",
+    "contact-management"
+  ],
+  "author": "nishanthIT",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10",
+    "@types/readline-sync": "^1.4.4"
+  }
+}
